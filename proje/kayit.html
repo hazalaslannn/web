@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title> KAYIT FORMU </title>
+        <link rel="stylesheet" href="proje.css">
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+        <style>
+            body{
+                background-color: rgb(54, 54, 54);
+            }
+            #genel{
+                background-color: rgb(131, 131, 131);
+                width: 500px;
+                height: 700px;
+                margin: auto;
+                margin-top: 30px;
+                padding: 20px 20px;
+                font-size: 20px;
+                border-radius: 5px;
+            }
+            #genel input{
+                width: 90%;
+                padding: 12px 20px;
+                margin: 10px 0;
+                display: block;
+                height: 20px;
+                border-radius: 10px;
+            }
+            #genel p{
+                text-align: center;
+            }
+            #dis{
+                width: 600px;
+                height: 800px;
+                border-top: 8px solid white;
+                border-bottom: 8px solid white;
+                margin: auto;
+                margin-top: 100px;
+                border-radius: 20px;
+            }
+            #enalt2{
+                background-color: #2b2a2a;
+                width: 1909px;
+                height: 25px;
+                margin-left: -650px;
+                margin-top: 80px;
+            }
+            #enalt2 p{
+                 color: rgb(184, 184, 184);
+                 font-size: large;
+                 text-align: center;
+                 margin: auto;
+}
+            
+        </style>
+    </head>
+    <body>
+        <div class="navbar" style="margin-left: -8px;">
+            <img src="images/Cool-Text-434625840826755.png" alt="" style="float: left; width: 250px; height: 75px; margin-left: 10px; margin-top: 5px;">
+            <a href="anasayfa.html" style="margin-left: 300px;"><i class="fa fa-fw fa-home"></i>ANASAYFA</a>
+                  <a href="icerik.html" ><i class="fa fa-fw fa-search"></i>İÇERİKLER</a>
+                  <a href="hakkimizda.html"><i class="fa fa-address-card"></i>HAKKIMIZDA</a>
+                  <a href="kayit.html"><i class="fa fa-user"></i>KAYIT OL</a>
+                  <a href="iletisim.html"><i class="fa fa-fw  fa-paper-plane"></i>İLETİŞİM</a>
+    
+            <div class="sosyalbutonlar">
+              <a href="#" class="fab fa-twitter" style="margin-left: 350px;"></a>
+              <a href="#" class="fab fa-youtube"></a>
+              <a href="#" class="fab fa-instagram"></a>
+              <a href="#" class="fab fa-pinterest"></a>
+            </div>
+          </div>
+          <div id="dis">
+                <div id="genel">
+            <div class="oturumac">
+            <p style="font-size: 30px;"><b>Üye Ol</b></p>
+            <br><br>
+            <div class="uyeol" id="uyeolform">
+                <label for="ad"><b>Kullanıcı Adı</b></label> <br>
+                <input type="text" id="ad" placeholder="Kullanıcı Adını Oluşturunuz" name="ad" required=""> <br>
+                <label for="eposta"> <b> E-mail</b> </label> <br>
+                <input type="email" name="mail" id="mail" placeholder="E-mail Adresinizi Giriniz" required=""> <br>
+                <label for="psw"><b>Şifre</b></label> <br>
+                <input type="password" placeholder="Şifrenizi Belirleyiniz" id="sifre1" required=""> <br>
+                <label for="psw"><b>Şifre Tekrar</b></label> <br>
+                <input type="password" placeholder="Şifrenizi Tekrar Giriniz" id="sifre2" required=""> <br>
+                <button type="submit" id="uyeolbtn" style="height: 50px; width: 100%; background-color: #394546; color: white; margin-top: 10px; border-radius: 30px; ">
+                    <b>Üye Ol</b>
+                </button>
+            </div>
+          </div>
+          </div>
+
+          <div id="alt" style="margin-top: 60px;">
+            <img src="images/Cool-Text-434625840826755.png" alt="" style="margin-left: 50px; width: 500px;">
+            <div class="sosyalbutonlar" style="margin-left: -200px;">
+             <a href="#" class="fab fa-twitter" style="margin-left: 400px;"></a>
+             <a href="#" class="fab fa-youtube"></a>
+             <a href="#" class="fab fa-instagram"></a>
+             <a href="#" class="fab fa-pinterest"></a>
+           </div>
+           <div id="enalt2" style="margin-right: 400ox;">
+             <p>Yapay Zeka Ticaret A.Ş 2023 <strong>© Tüm Hakkı Saklıdır.</strong></p>
+           </div>
+          </div>
+            <script>
+                var uyeol = document.getElementById("uyeol")
+                var girisyap = document.getElementById("girisyap")
+                var sifre1 = document.getElementById("sifre1")
+                var sifre2 = document.getElementById("sifre2")
+                var uyeolbtn = document.getElementById("uyeolbtn")
+                var girisyapbtn = document.getElementById("girisyapbtn")
+                var sifregiris = document.getElementById("sifregiris")
+                var ka = document.getElementById("ka")
+                var ad = document.getElementById("ad")
+                var mail = document.getElementById("mail")
+        
+                uyeolbtn.onclick = function (event) {
+        
+                    if (sifre1.value != sifre2.value) {
+                        alert("Şifreler aynı değil")
+                    }
+        
+                    if (ad.value == "" || mail.value == "" || sifre1.value == "" || sifre2.value == "") {
+                        alert("Lütfen boş bırakmayınız")
+                    }
+                    if (ad.value != "" && mail.value != "" && sifre1.value != "" && sifre2.value != "" && sifre1.value == sifre2.value) {
+                        window.open("anasayfa.html")
+        
+        
+                    }
+                }
+            </script>
+        </div>
+    </body>
+</html>

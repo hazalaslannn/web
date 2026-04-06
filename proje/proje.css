@@ -1,0 +1,83 @@
+body{
+  background-color: #3a3a3a;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.navbar {
+  overflow: hidden;
+  background-color: #1a1919;
+  position: fixed; 
+  top: 0; 
+  width: 100%; 
+  height: 73px;
+margin-right: 5px;
+box-shadow: 0 0 40px 0 black;
+
+}
+
+.navbar a {
+  float: left;
+  display: block;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 35px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  border-bottom: 5px solid #2147af;
+  color: rgb(165, 165, 165);
+
+}
+.sosyalbutonlar a{
+  padding: 15px 15px;
+  float: left;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  margin-top: 15px;
+}
+.sosyalbutonlar a:hover{
+  color: rgb(168, 168, 168);
+  border: 0;
+}
+
+/*/////////////////////*/
+#altkutular{
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+  width: 1903px;
+  height: 600px;
+  margin-top: 40px;
+  float: left;
+  text-align: center;
+  margin-left: -8px;
+}
+#altkutular p{
+   margin-left: 50px;
+   color: rgb(90, 90, 90);
+   line-height:1.8;
+}
+#alt{
+  margin-top: 2437px;
+  width: 1200px;
+  height: 180px;margin-left: -8px;
+}
+#alt .sosyalbutonlar{
+  margin-left: 450px;
+  margin-top: -60px;
+}
+#alt .sosyalbutonlar a{
+  font-size: large;
+  text-decoration: none;
+}
+#enalt{
+  background-color: #2b2a2a;
+  width: 1909px;
+  height: 25px;
+  margin-left: -8px;
+  margin-top: 80px;
+}
+#enalt p{
+  color: rgb(184, 184, 184);
+  font-size: large;
+  text-align: center;
+  margin: auto;
+}

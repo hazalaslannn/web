@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title> İLETİŞİMS </title>
+        <link rel="stylesheet" href="proje.css">
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+        <style>
+          #anadiv{
+            border: 5px solid white;
+            width: 1885px;
+            height: 820px;
+            margin-top: 80px;
+            background-color: white;
+          }
+          #ilet{
+            margin: auto;
+            width: 800px;
+            height: 700px;
+            border: 3px solid rgb(199, 199, 199);
+            margin-top: 20px;
+          }
+          #ilet input{
+                width: 90%;
+                padding: 12px 20px;
+                margin: 10px 15px;
+                display: block;
+                height: 10px;
+                border: 1px solid rgb(145, 145, 145);
+            }
+            #ilet label{
+              margin-left: 15px;
+            }
+            #enalt3{
+              width: 1100px;
+            }
+        </style>
+    </head>
+    <body style="background-color: rgb(56, 56, 56);">
+        <div class="navbar" style="margin-left: -8px;">
+            <img src="images/Cool-Text-434625840826755.png" alt="" style="float: left; width: 250px; height: 75px; margin-left: 10px; margin-top: 5px;">
+            <a href="anasayfa.html" style="margin-left: 300px;"><i class="fa fa-fw fa-home"></i>ANASAYFA</a>
+                  <a href="icerik.html" ><i class="fa fa-fw fa-search"></i>İÇERİKLER</a>
+                  <a href="hakkimizda.html"><i class="fa fa-address-card"></i>HAKKIMIZDA</a>
+                  <a href="kayit.html"><i class="fa fa-user"></i>KAYIT OL</a>
+                  <a href="iletisim.html"><i class="fa fa-fw  fa-paper-plane"></i>İLETİŞİM</a>
+    
+            <div class="sosyalbutonlar">
+              <a href="#" class="fab fa-twitter" style="margin-left: 350px;"></a>
+              <a href="#" class="fab fa-youtube"></a>
+              <a href="#" class="fab fa-instagram"></a>
+              <a href="#" class="fab fa-pinterest"></a>
+            </div>
+          </div>
+          
+          <div id="anadiv">
+            <h1 style="text-align: center; color: rgb(0, 0, 0);"> Bize Ulaşın</h3>
+            <div id="ilet">
+              <form action="#">
+              <h2 style="text-align: center; margin-top: 50px; color: rgb(138, 138, 138);">İletişim</h2>
+      
+              <div style="width: 45%; height: auto; float: left;">
+                  <input type="text" placeholder="Adınız Soyadınız">
+              </div>
+              <div style="width: 45%; height: auto; float: right; margin-right: 40px;">
+                  <input type="email" placeholder="Mail Adresiniz">
+              </div> <br>
+              <input type="text" placeholder="Konu Giriniz" style="width: 728px;">
+      
+              <textarea name=""placeholder="Mesajınızı Giriniz" id="mesaj" style="height: 100px; width: 765px; margin-left: 15px;"></textarea> <br>
+      
+              <button id="btn" style="height: 40px ; width: 100px;margin-left: 15px; margin-top: 10px; background-color: rgb(0, 183, 255); color: white; float: left; border-radius: 100px; margin-bottom: 50px; ">
+                  <b>Gönder</b></button>
+      
+          </form>
+          <div style="margin-left:15px;  width: 300px; height: 50px; text-align: center; margin-top: 70px; padding: 30px;">
+            <h3> Adres </h5>
+              <p style="color: rgb(161, 161, 161);">Bizi Ziyarete Gelin: </p>
+            <p style="color: rgb(161, 161, 161);">Tantavi Mah. Menteşoğlu Cad. No:25 Kat:2 Terra Plaza Ümraniye/İSTANBUL / TÜRKİYE (34696)</p>
+          </div>
+          <div style="background-color: rgb(255, 255, 255);  width: 300px; height: 200px; text-align: center; margin-left: 400px; margin-top: -70px;">
+            <p style="color: rgb(161, 161, 161);"><b>Tel:</b>  +90 850 200 0 444</p>
+             <p style="color: rgb(161, 161, 161);"><b>Fax:</b>  +90 216 606 29 89</p> 
+
+          </div>
+          
+            </div>
+          </div>
+          <script>
+            var btn = document.getElementById("btn")
+            btn.onclick = function (event) {
+                alert("Mesajınız Alınmıştır")
+            }
+        </script>
+        <div id="alt" style="margin-top: 30px;">
+          <img src="images/Cool-Text-434625840826755.png" alt="" style="margin-left: 650px; width: 500px;">
+          <div class="sosyalbutonlar" style="margin-left: 400px;">
+           <a href="#" class="fab fa-twitter" style="margin-left: 400px;"></a>
+           <a href="#" class="fab fa-youtube"></a>
+           <a href="#" class="fab fa-instagram"></a>
+           <a href="#" class="fab fa-pinterest"></a>,
+           <div id="enalt" style="margin-left: -410px;">
+            <p>Yapay Zeka Ticaret A.Ş 2023 <strong>© Tüm Hakkı Saklıdır.</strong></p>
+          </div>
+         </div>
+        </div>
+    </body>
+</html>
